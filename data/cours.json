@@ -14,9 +14,9 @@
    "question": "Comment le cours définit-il l'accueil ?",
    "reponse": "La façon de recevoir les patients et l'espace où se déroule la rencontre avec la structure",
    "faux": [
-    "Le premier contact, physique ou téléphonique, entre le patient et le secrétariat",
-    "L'ensemble des démarches administratives réalisées à l'arrivée du patient",
-    "La salle où le patient patiente avant d'être reçu par le professionnel"
+    "Uniquement l'espace situé à l'entrée, où le patient est reçu",
+    "Uniquement la façon dont le SAMA reçoit et écoute le patient",
+    "L'ensemble des démarches administratives réalisées à l'arrivée du patient"
    ],
    "explication": "Deux dimensions : la manière de recevoir (posture, comportement) et l'espace où a lieu la rencontre."
   },
@@ -52,11 +52,11 @@
    "question": "Quelles sont les 4 grandes missions du SAMA en matière d'accueil ?",
    "reponse": "Accueil physique, accueil téléphonique, gestion des demandes, orientation des patients",
    "faux": [
-    "Informer, renseigner, orienter et rassurer le patient tout au long de sa venue",
-    "Accueil physique, prise de rendez-vous, encaissement des actes, classement",
-    "Accueil des patients, facturation, archivage des dossiers, orientation"
+    "Faire patienter, éconduire, orienter, transmettre un message",
+    "Saluer, poser une question simple, écouter sans interrompre, conclure",
+    "Accès, information, coordination, adaptation du parcours"
    ],
-   "explication": "Informer et renseigner sont des actions faites à l'intérieur de ces missions, pas les missions elles-mêmes."
+   "explication": "Les autres propositions sont aussi des listes du cours : les 4 actions clés, les savoir-faire de base, les axes de l'accessibilité."
   },
   {
    "id": "accueil-intermediaire",
@@ -199,14 +199,14 @@
    "id": "accueil-compris",
    "cat": "cours",
    "module": "Accueil physique",
-   "question": "Pourquoi le cours insiste-t-il pour « toujours s'assurer d'avoir été compris » ?",
-   "reponse": "Un patient qui a mal compris peut mal suivre une consigne, se tromper de lieu ou d'horaire",
+   "question": "Comment le SAMA s'assure-t-il d'avoir été compris ?",
+   "reponse": "Il fait reformuler le patient ou lui pose une question de contrôle",
    "faux": [
-    "Pour montrer au patient que le SAMA maîtrise bien son sujet et le rassurer",
-    "Pour éviter d'avoir à reformuler la même information plus tard dans la journée",
-    "Parce que c'est une obligation légale liée au secret professionnel du SAMA"
+    "Il lui demande « Vous avez bien compris ? » avant de conclure",
+    "Il répète la consigne une deuxième fois, plus lentement",
+    "Il observe si le patient acquiesce pendant l'explication"
    ],
-   "explication": "Vérifier la compréhension (reformulation, question de contrôle) évite les erreurs dans la suite du parcours."
+   "explication": "« Vous avez compris ? » appelle un oui par politesse, et hocher la tête ne prouve rien. Faire reformuler montre ce que le patient a vraiment retenu. Un patient qui a mal compris peut mal suivre une consigne ou se tromper de lieu ou d'horaire."
   },
   {
    "id": "communication-profession-01",
@@ -419,26 +419,27 @@
    "id": "prise-en-compte-du-handi-06",
    "cat": "cours",
    "module": "Prise en compte du handicap",
-   "question": "Lequel ne fait PAS partie des 6 réflexes du SAMA face au handicap ?",
-   "reponse": "Adapter l'infrastructure des locaux",
+   "question": "Lequel n'est PAS un des 6 réflexes du SAMA face à une personne en situation de handicap ?",
+   "reponse": "S'adresser d'abord à l'aidant, pour gagner du temps",
    "faux": [
     "Vérifier les besoins d'accessibilité",
     "Orienter vers le bon interlocuteur",
     "Respecter le rythme, la confidentialité et la dignité"
    ],
-   "explication": "L'aménagement des locaux relève de l'axe accessibilité, vu séparément."
+   "explication": "Au contraire : on accueille la personne directement. L'aidant aide mais ne remplace pas la personne."
   },
   {
    "id": "prise-en-compte-du-handi-07",
    "cat": "cours",
    "module": "Prise en compte du handicap",
-   "question": "Quels sont les 4 axes de l'accessibilité ?",
-   "reponse": "Accès, information, coordination, adaptation du parcours",
+   "question": "Parmi les 4 axes de l'accessibilité, en quoi consiste l'axe « coordination » ?",
+   "reponse": "Anticiper une difficulté, signaler un aménagement, prévenir d'un retard ou d'un changement",
    "faux": [
-    "Accueil, orientation, transmission, suivi",
-    "Locaux, téléphone, numérique, signalétique",
-    "Écoute, reformulation, orientation, traçabilité"
-   ]
+    "Rendre accessibles les locaux, le téléphone, le numérique et l'organisation",
+    "Donner une information simple, claire et compréhensible, au bon moment",
+    "Mieux préparer le RDV, réduire l'attente, choisir un lieu accessible"
+   ],
+   "explication": "Les 4 axes : accès, information, coordination, adaptation du parcours. Plus c'est anticipé, plus l'accueil est fluide."
   },
   {
    "id": "prise-en-compte-du-handi-08",
@@ -469,14 +470,14 @@
    "id": "prise-en-compte-du-handi-10",
    "cat": "cours",
    "module": "Prise en compte du handicap",
-   "question": "Lors de la prise de RDV d'une personne en situation de handicap, que peut-on prévoir ?",
-   "reponse": "Un créneau plus long ou réparti sur plusieurs RDV",
+   "question": "À la prise de RDV d'une personne en situation de handicap, que lui demande-t-on ?",
+   "reponse": "Ses besoins particuliers : accessibilité, accompagnant, chien guide, communication",
    "faux": [
-    "Le premier créneau du matin, systématiquement",
-    "Un RDV uniquement en présence d'un aidant",
-    "Un créneau en fin de journée pour éviter l'affluence"
+    "La nature exacte de son handicap, pour prévenir le médecin",
+    "Son taux d'incapacité reconnu par la MDPH",
+    "Si un aidant pourra répondre aux questions à sa place"
    ],
-   "explication": "Demander aussi les besoins particuliers : accessibilité, accompagnant, chien guide, communication."
+   "explication": "On s'intéresse aux besoins, pas au diagnostic. Selon les besoins : créneau plus long ou réparti sur plusieurs RDV, fiche FALC, documents d'aide à la compréhension (ex. SantéBD)."
   },
   {
    "id": "prise-en-compte-du-handi-11",
@@ -498,10 +499,11 @@
    "question": "Pour le SAMA, la relation avec les aidants se résume en 4 verbes. Lesquels ?",
    "reponse": "Observer, alerter, transmettre, faciliter",
    "faux": [
-    "Accueillir, écouter, orienter, accompagner",
-    "Vérifier, reformuler, tracer, transmettre",
-    "Informer, rassurer, expliquer, conclure"
-   ]
+    "Je vérifie, je reformule, je transmets, je trace",
+    "Identifier, contrôler, décider, tracer",
+    "Informer, prioriser, communiquer, réorganiser"
+   ],
+   "explication": "Les autres propositions viennent d'autres parties du cours : le mémo de coordination, le traitement NOÉMIE, la gestion des RDV."
   },
   {
    "id": "dossier-medical-du-patie-01",
@@ -523,11 +525,11 @@
    "question": "Au sein d'un même établissement, combien de dossiers a un patient ?",
    "reponse": "Un seul, consulté par tous les services qui le prennent en charge",
    "faux": [
+    "Un par professionnel de santé consulté dans l'établissement",
     "Un par service fréquenté, chacun gérant le sien",
-    "Un par hospitalisation, archivé à chaque sortie",
-    "Deux : un dossier papier et un dossier numérique"
+    "Un par hospitalisation, archivé à chaque sortie"
    ],
-   "explication": "En revanche, il a un dossier par professionnel de santé qui le suit en ville."
+   "explication": "Un seul dossier, même s'il existe à la fois en papier et en informatique. En ville, c'est différent : le patient a un dossier chez chaque professionnel de santé qui le suit."
   },
   {
    "id": "dossier-medical-du-patie-03",
@@ -571,14 +573,14 @@
    "id": "dossier-medical-du-patie-06",
    "cat": "cours",
    "module": "Dossier médical du patient",
-   "question": "Quelles catégories d'informations du dossier peuvent être communiquées ?",
-   "reponse": "Les catégories 1 et 2",
+   "question": "Quelles informations du dossier médical ne peuvent PAS être communiquées au patient ?",
+   "reponse": "Celles recueillies auprès de tiers qui ne participent pas à sa prise en charge",
    "faux": [
-    "Les 3 catégories",
-    "Uniquement la catégorie 1",
-    "Les catégories 2 et 3"
+    "Celles recueillies en consultation externe, aux urgences ou à l'admission",
+    "La lettre de liaison et les ordonnances de sortie rédigées en fin de séjour",
+    "Les comptes rendus d'examens et les résultats d'analyses de laboratoire"
    ],
-   "explication": "La catégorie 3 (infos recueillies auprès de tiers ne participant pas à la prise en charge) n'est pas communicable."
+   "explication": "Le dossier contient 3 catégories d'informations (art. R.1112-2) : celles recueillies à l'admission ou en consultation, celles formalisées en fin de séjour, et celles venant de tiers extérieurs à la prise en charge. Seules les deux premières sont communicables."
   },
   {
    "id": "dossier-medical-du-patie-07",
@@ -646,13 +648,14 @@
    "id": "dossier-medical-du-patie-12",
    "cat": "cours",
    "module": "Dossier médical du patient",
-   "question": "La conservation du dossier doit garantir…",
+   "question": "Le dossier médical doit être conservé de façon à garantir…",
    "reponse": "Accessibilité, intégrité, confidentialité",
    "faux": [
-    "Rapidité, gratuité, accessibilité",
-    "Traçabilité, anonymat, archivage papier",
-    "Confidentialité, destruction après 5 ans, sauvegarde"
-   ]
+    "Rigueur scientifique, indépendance, transparence",
+    "Solidarité, universalité, égalité d'accès",
+    "Clarté, concision, correction"
+   ],
+   "explication": "Objectif : assurer la continuité des soins, répondre aux demandes d'accès des patients et servir de preuve en cas de recherche de responsabilité. Les autres propositions sont les valeurs de la HAS, les principes de la Sécu et les qualités d'un écrit pro."
   },
   {
    "id": "systeme-de-sante-01",
@@ -688,8 +691,8 @@
    "reponse": "Rigueur scientifique, indépendance, transparence",
    "faux": [
     "Solidarité, universalité, égalité d'accès",
-    "Qualité, sécurité et efficacité des soins",
-    "Prévention, régulation et contrôle des coûts"
+    "Accessibilité, intégrité, confidentialité",
+    "Écoute, discrétion, sens du service"
    ]
   },
   {
@@ -960,13 +963,14 @@
    "id": "gestion-des-rdv-et-urgen-11",
    "cat": "cours",
    "module": "Gestion des RDV et urgences",
-   "question": "Le médecin doit partir plus tôt que prévu. Que fait le SAMA ?",
-   "reponse": "Il ajuste les derniers créneaux et informe les patients sans promettre d'horaire",
+   "question": "Le médecin doit partir 1 h plus tôt que prévu. Que fait le SAMA pour les patients de cette dernière heure ?",
+   "reponse": "Il les prévient au plus tôt et leur propose un autre créneau, sans promettre d'horaire non garanti",
    "faux": [
-    "Il reçoit lui-même les derniers patients pour les faire patienter",
-    "Il garde les rendez-vous prévus en espérant que le médecin revienne",
-    "Il annule tous les rendez-vous de la journée et les reprogramme"
-   ]
+    "Il les laisse venir et leur explique la situation à leur arrivée",
+    "Il attend que le départ soit confirmé en fin de journée pour les prévenir",
+    "Il les reçoit lui-même pour un premier échange en attendant un autre RDV"
+   ],
+   "explication": "Réflexe de l'exercice pratique : ajuster les derniers créneaux et informer sans promettre un horaire qu'on ne peut pas garantir."
   },
   {
    "id": "gestion-des-rdv-et-urgen-12",
@@ -1202,14 +1206,14 @@
    "id": "terminologie-et-anatomie-08",
    "cat": "cours",
    "module": "Terminologie et anatomie",
-   "question": "Combien de litres de sang les reins filtrent-ils par jour ?",
-   "reponse": "Environ 120 L",
+   "question": "Quelle quantité d'urine les reins produisent-ils par jour ?",
+   "reponse": "1 à 2 L",
    "faux": [
-    "Environ 12 L",
-    "Environ 1 à 2 L",
-    "Environ 8 000 L"
+    "0,2 à 0,5 L",
+    "5 à 6 L",
+    "10 à 12 L"
    ],
-   "explication": "Ils produisent 1 à 2 L d'urine par jour. Le cœur, lui, distribue environ 8 000 L de sang par jour."
+   "explication": "La vessie, elle, stocke 300 à 600 ml d'urine avant la miction."
   },
   {
    "id": "terminologie-et-anatomie-09",
@@ -1303,10 +1307,11 @@
    "question": "Quelles sont les 3 étapes pour analyser une demande de RDV ?",
    "reponse": "Identifier la spécialité, reformuler le motif en langage clair, préciser le mot médical principal",
    "faux": [
-    "Vérifier l'identité, évaluer l'urgence, proposer un créneau",
-    "Écouter, noter, transmettre au médecin",
+    "Évaluer la gravité, choisir le médecin, fixer le créneau",
+    "Demander le diagnostic au patient, le noter, le transmettre",
     "Identifier le motif, chercher le diagnostic, orienter vers un spécialiste"
-   ]
+   ],
+   "explication": "Le SAMA ne pose pas de diagnostic et n'évalue pas la gravité : il identifie, reformule et repère le mot médical."
   },
   {
    "id": "vocabulaire-par-speciali-05",
@@ -1738,14 +1743,14 @@
    "id": "encaissement-et-facturat-05",
    "cat": "cours",
    "module": "Encaissement et facturation",
-   "question": "Quelle retenue s'applique hors parcours de soins ?",
-   "reponse": "10,60 €",
+   "question": "Hors parcours de soins, la mutuelle rembourse-t-elle la pénalité ?",
+   "reponse": "Non, elle reste à la charge du patient",
    "faux": [
-    "2,00 €",
-    "5,30 €",
-    "16,50 €"
+    "Oui, intégralement, si le contrat est responsable",
+    "Oui, mais seulement la moitié",
+    "Oui, si le patient a moins de 25 ans"
    ],
-   "explication": "La mutuelle ne couvre pas cette pénalité."
+   "explication": "La majoration du ticket modérateur hors parcours n'est pas prise en charge par la complémentaire."
   },
   {
    "id": "encaissement-et-facturat-06",
@@ -1758,7 +1763,7 @@
     "Le gynécologue",
     "Le stomatologue"
    ],
-   "explication": "Accès direct : stomato, ophtalmo, psy, neuropsy, gynéco."
+   "explication": "Accès direct : stomato, ophtalmo, gynéco, et psychiatre ou neuropsychiatre pour les 16-25 ans."
   },
   {
    "id": "encaissement-et-facturat-07",
@@ -1852,13 +1857,14 @@
    "id": "sesam-vitale-et-teletran-03",
    "cat": "cours",
    "module": "SESAM-Vitale et télétransmission",
-   "question": "En combien de temps la CPAM traite-t-elle une FSE ?",
-   "reponse": "48 h",
+   "question": "Dans quel cas utilise-t-on une feuille de soins papier ?",
+   "reponse": "Quand le patient n'a pas sa carte Vitale",
    "faux": [
-    "24 h",
-    "7 jours",
-    "2 ans"
-   ]
+    "Quand le patient est en ALD",
+    "Pour toute consultation de spécialiste",
+    "Quand le patient bénéficie du tiers payant"
+   ],
+   "explication": "Le patient la remplit, la signe et l'envoie à sa CPAM, dans un délai de 2 ans maximum."
   },
   {
    "id": "sesam-vitale-et-teletran-04",
@@ -2303,14 +2309,14 @@
    "id": "loi-kouchner-et-protecti-09",
    "cat": "cours",
    "module": "Loi Kouchner et protection",
-   "question": "Quel arrêt de 1942 consacre le respect du consentement préalable du malade ?",
-   "reponse": "L'arrêt Teyssier",
+   "question": "Quel texte consacre le respect du consentement préalable du malade ?",
+   "reponse": "L'arrêt Teyssier (28/01/1942)",
    "faux": [
-    "L'arrêt Mercier",
-    "La loi Boulin",
-    "La charte du malade hospitalisé"
+    "L'arrêt Mercier (20/05/1936)",
+    "La loi Boulin (31/12/1970)",
+    "La 1re charte du malade hospitalisé (20/09/1974)"
    ],
-   "explication": "L'arrêt Mercier (1936) porte sur la responsabilité du médecin."
+   "explication": "L'arrêt Mercier porte sur la responsabilité du médecin."
   },
   {
    "id": "loi-kouchner-et-protecti-10",
@@ -2354,14 +2360,14 @@
    "id": "loi-kouchner-et-protecti-13",
    "cat": "cours",
    "module": "Loi Kouchner et protection",
-   "question": "Quelle est la durée d'une curatelle avant révision ?",
-   "reponse": "5 à 10 ans",
+   "question": "Quelle est la durée maximale d'une première mesure de curatelle, en règle générale ?",
+   "reponse": "5 ans",
    "faux": [
-    "1 an renouvelable",
-    "2 à 3 ans",
-    "À vie, sans révision"
+    "1 an",
+    "2 ans",
+    "20 ans"
    ],
-   "explication": "Plus souple que la tutelle : la personne est autonome mais a besoin d'assistance pour certains actes."
+   "explication": "Le juge peut aller jusqu'à 10 ans si l'état de santé ne peut pas s'améliorer. Puis la mesure est révisée. La curatelle est plus souple que la tutelle."
   },
   {
    "id": "loi-kouchner-et-protecti-14",
@@ -2943,14 +2949,14 @@
    "id": "classement-et-archivage-15",
    "cat": "cours",
    "module": "Classement et archivage",
-   "question": "Quand faudra-t-il pouvoir émettre des factures électroniques ?",
+   "question": "Pour un cabinet médical (TPE), à partir de quand faut-il pouvoir émettre des factures électroniques ?",
    "reponse": "Septembre 2027",
    "faux": [
     "Septembre 2026",
     "Janvier 2026",
     "Janvier 2028"
    ],
-   "explication": "Septembre 2026 : être capable d'en recevoir."
+   "explication": "Toutes les entreprises doivent pouvoir en recevoir dès septembre 2026. Les grandes entreprises et les ETI émettent dès septembre 2026, les PME et TPE en septembre 2027."
   },
   {
    "id": "compte-rendu-medical-01",
@@ -2968,14 +2974,15 @@
   {
    "id": "compte-rendu-medical-02",
    "cat": "cours",
-   "module": "Compte rendu médical",
+   "module": "SESAM-Vitale et télétransmission",
    "question": "Une ordonnance bizone sert à distinguer…",
    "reponse": "Les soins liés à l'ALD des autres soins",
    "faux": [
     "Les médicaments remboursés des non remboursés",
     "Les adultes des enfants",
     "Les prescriptions de ville et d'hôpital"
-   ]
+   ],
+   "explication": "La partie haute concerne les soins liés à l'ALD (pris en charge à 100 %), la partie basse les autres soins (remboursement habituel)."
   },
   {
    "id": "compte-rendu-medical-03",

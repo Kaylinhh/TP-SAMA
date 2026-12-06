@@ -47,11 +47,11 @@
    "exemples": [
     {
      "mot": "Acromégalie",
-     "def": "Maladie hormonale causée par une tumeur bénigne de l'hypophyse, provoquant une production excessive d'hormone de croissance"
+     "def": "Grossissement anormal des extrémités (mains, pieds, visage), dû à un excès d'hormone de croissance"
     },
     {
      "mot": "Acropathie",
-     "def": "Affection/maladie touchant les extrémités du corps"
+     "def": "Maladie qui touche les extrémités du corps"
     }
    ]
   },
@@ -62,8 +62,12 @@
    "sens": "Autre",
    "exemples": [
     {
+     "mot": "Allogreffe",
+     "def": "Greffe dont le donneur est une autre personne"
+    },
+    {
      "mot": "Allopathie",
-     "def": "Médecine classique/conventionnelle qui utilise des traitements ayant des effets contraires aux symptômes de la maladie"
+     "def": "Médecine classique : soigner par un traitement « autre », qui agit contre les symptômes"
     }
    ],
    "syn": "autre"
@@ -196,11 +200,7 @@
    "exemples": [
     {
      "mot": "Catabolisme",
-     "def": "Phase au cours de laquelle les aliments assimilés sont transformés en énergie"
-    },
-    {
-     "mot": "Catatonie",
-     "def": "Trouble psychomoteur complexe caractérisé par une inertie physique, une absence de réaction à l'environnement et des anomalies du comportement"
+     "def": "Dégradation des aliments assimilés pour produire de l'énergie"
     }
    ],
    "syn": "destruction"
@@ -225,7 +225,11 @@
    "exemples": [
     {
      "mot": "Clinique",
-     "def": "Lieu de prise en charge des patients"
+     "def": "Établissement où les patients sont soignés, alités"
+    },
+    {
+     "mot": "Examen clinique",
+     "def": "Examen fait au lit du malade, par l'observation et la palpation"
     }
    ]
   },
@@ -236,12 +240,16 @@
    "sens": "Cellule",
    "exemples": [
     {
+     "mot": "Cytologie",
+     "def": "Étude des cellules"
+    },
+    {
      "mot": "Cytotoxique",
-     "def": "Substance ou une cellule qui détruit ou endommage les cellules de l'organisme (chimiothérapie)"
+     "def": "Toxique pour les cellules (ex. chimiothérapie)"
     },
     {
      "mot": "Lymphocyte",
-     "def": "Cellule (type de globule blanc) qui joue un rôle clé dans le système immunitaire"
+     "def": "Cellule de la lymphe : un type de globule blanc"
     }
    ]
   },
@@ -310,7 +318,7 @@
    "exemples": [
     {
      "mot": "Ectoderme",
-     "def": "Couche externe des cellules de l'embryon, aussi appelée ectoblaste, qui forme la peau et le système nerveux"
+     "def": "Couche de cellules la plus en dehors de l'embryon, qui forme la peau et le système nerveux"
     }
    ],
    "syn": "dehors"
@@ -323,7 +331,7 @@
    "exemples": [
     {
      "mot": "Encéphale",
-     "def": "Ensemble des organes du système nerveux central contenus dans le crâne (cerveau, cervelet, tronc cérébral)"
+     "def": "Ce qui est dans la tête (céphale) : cerveau, cervelet, tronc cérébral"
     }
    ],
    "syn": "dedans"
@@ -368,8 +376,12 @@
    "sens": "Cause",
    "exemples": [
     {
+     "mot": "Étiologie",
+     "def": "Étude des causes d'une maladie"
+    },
+    {
      "mot": "Étiopathie",
-     "def": "Thérapie manuelle non conventionnelle qui cherche la cause des douleurs pour les soigner à la racine, sans utiliser de médicaments"
+     "def": "Thérapie manuelle qui cherche la cause des douleurs"
     }
    ]
   },
@@ -381,11 +393,11 @@
    "exemples": [
     {
      "mot": "Eutocie",
-     "def": "Caractère normal, naturel et sans complications (accouchement)"
+     "def": "Accouchement qui se passe bien, sans complication"
     },
     {
      "mot": "Euphorie",
-     "def": "Sentiment de bien-être, de joie et d'optimisme"
+     "def": "Sentiment de bien-être et de joie"
     }
    ]
   },
@@ -397,11 +409,11 @@
    "exemples": [
     {
      "mot": "Exérèse",
-     "def": "Intervention chirurgicale consistant à enlever une partie du corps, un organe entier, une tumeur ou une lésion anormale"
+     "def": "Retrait chirurgical hors du corps d'un organe, d'une tumeur ou d'une lésion"
     },
     {
      "mot": "Exophtalmie",
-     "def": "Saillie ou protrusion d'un ou des deux globes oculaires hors de l'orbite"
+     "def": "Œil qui ressort hors de l'orbite"
     }
    ],
    "syn": "dehors"
@@ -430,8 +442,12 @@
    "sens": "Estomac",
    "exemples": [
     {
+     "mot": "Gastrite",
+     "def": "Inflammation de l'estomac"
+    },
+    {
      "mot": "Gastroentérologie",
-     "def": "Spécialité médicale qui étudie, diagnostique et soigne les maladies de l'appareil digestif"
+     "def": "Spécialité de l'estomac (gastro) et des intestins (entéro), et plus largement de l'appareil digestif"
     }
    ]
   },
@@ -443,7 +459,7 @@
    "exemples": [
     {
      "mot": "Génétique",
-     "def": "Science de l'hérédité qui étudie les gènes, l'ADN et la transmission des caractères d'une génération à l'autre"
+     "def": "Science de l'hérédité : comment les caractères sont créés et transmis d'une génération à l'autre"
     }
    ],
    "syn": "engendrer"
@@ -456,11 +472,11 @@
    "exemples": [
     {
      "mot": "Diagnostic",
-     "def": "Identification d'une maladie à partir de ses signes et symptômes"
+     "def": "Connaissance de la maladie à travers ses signes et symptômes"
     },
     {
      "mot": "Pathognomonique",
-     "def": "Se dit d'un signe typique d'une maladie précise, qui suffit à la confirmer"
+     "def": "Se dit d'un signe qui fait connaître à coup sûr une maladie précise"
     }
    ]
   },
@@ -505,11 +521,11 @@
    "exemples": [
     {
      "mot": "Homogène",
-     "def": "Un tout dont la structure, la composition ou les éléments sont semblables et uniformes en tout point"
+     "def": "Composé d'éléments semblables, uniforme"
     },
     {
      "mot": "Homéostasie",
-     "def": "Capacité d'un organisme à maintenir son milieu intérieur stable (ex. taux de sucre, température)"
+     "def": "Capacité de l'organisme à garder constant son milieu intérieur (température, glycémie…)"
     }
    ],
    "syn": "semblable"
@@ -522,15 +538,15 @@
    "exemples": [
     {
      "mot": "Hypertension",
-     "def": "Pression trop élevée du sang sur la paroi des artères (HTA)"
+     "def": "Pression du sang trop élevée dans les artères (HTA)"
     },
     {
      "mot": "Hyperesthésie",
-     "def": "Augmentation excessive de la sensibilité des cinq sens"
+     "def": "Sensibilité excessive, notamment au toucher ou à la douleur"
     },
     {
      "mot": "Hyperglycémie",
-     "def": "Haut taux de sucre dans le sang"
+     "def": "Taux de sucre trop élevé dans le sang"
     }
    ]
   },
@@ -617,7 +633,7 @@
     },
     {
      "mot": "Macroscopie",
-     "def": "Analyse d'un organe ou d'un tissu à l'œil nu"
+     "def": "Examen d'un organe ou d'un tissu à l'œil nu, à grande échelle"
     }
    ],
    "syn": "grand"
@@ -630,11 +646,11 @@
    "exemples": [
     {
      "mot": "Mégacôlon",
-     "def": "Affection caractérisée par une dilatation anormale du côlon"
+     "def": "Côlon anormalement grand, dilaté"
     },
     {
      "mot": "Mégalomanie",
-     "def": "Trouble psychologique caractérisé par un désir excessif de grandeur ou de gloire"
+     "def": "Désir excessif de grandeur ou de gloire"
     }
    ],
    "syn": "grand"
@@ -658,12 +674,12 @@
    "sens": "Mémoire",
    "exemples": [
     {
-     "mot": "Amnésique",
-     "def": "Perte totale ou partielle de la mémoire"
+     "mot": "Mnémotechnique",
+     "def": "Procédé qui aide la mémoire"
     },
     {
-     "mot": "Mnémotechnique",
-     "def": "Procédé qui aide à entraîner la mémoire"
+     "mot": "Amnésique",
+     "def": "Qui a perdu la mémoire (a- : absence)"
     }
    ],
    "syn": "memoire"
@@ -708,8 +724,12 @@
    "sens": "Muscle",
    "exemples": [
     {
+     "mot": "Myalgie",
+     "def": "Douleur musculaire"
+    },
+    {
      "mot": "Myocarde",
-     "def": "Muscle cardiaque qui pompe le sang (cœur)"
+     "def": "Muscle du cœur"
     }
    ]
   },
@@ -721,11 +741,11 @@
    "exemples": [
     {
      "mot": "Néonatal",
-     "def": "Nouveau-né"
+     "def": "Qui concerne le nouveau-né"
     },
     {
      "mot": "Néoplasie",
-     "def": "Croissance anormale"
+     "def": "Formation d'un tissu nouveau et anormal : une tumeur"
     }
    ]
   },
@@ -736,12 +756,12 @@
    "sens": "Maladie",
    "exemples": [
     {
-     "mot": "Nosocomial",
-     "def": "Maladie contractée dans un établissement de soins"
+     "mot": "Nosographie",
+     "def": "Description et classement des maladies"
     },
     {
-     "mot": "Nosographie",
-     "def": "Description méthodique et la classification des maladies"
+     "mot": "Nosocomial",
+     "def": "Se dit d'une maladie contractée dans un établissement de soins"
     }
    ],
    "syn": "maladie"
@@ -770,8 +790,16 @@
    "sens": "À côté de, près de, à travers",
    "exemples": [
     {
+     "mot": "Parathyroïde",
+     "def": "Petite glande située à côté de la thyroïde"
+    },
+    {
+     "mot": "Paramédical",
+     "def": "Qui est à côté du médical : infirmiers, kinés, orthophonistes…"
+    },
+    {
      "mot": "Paracentèse",
-     "def": "Ponction pour évacuer un liquide"
+     "def": "Ponction à travers la paroi (souvent de l'abdomen) pour évacuer un liquide"
     }
    ],
    "syn": "travers"
@@ -784,7 +812,11 @@
    "exemples": [
     {
      "mot": "Pathologie",
-     "def": "Science qui étudie les maladies, leurs causes et leurs symptômes"
+     "def": "Étude des maladies, de leurs causes et de leurs symptômes"
+    },
+    {
+     "mot": "Pathogène",
+     "def": "Qui provoque une maladie"
     }
    ],
    "syn": "maladie"
@@ -825,7 +857,11 @@
    "exemples": [
     {
      "mot": "Polyphagie",
-     "def": "Faim excessive"
+     "def": "Fait de manger en trop grande quantité, faim excessive"
+    },
+    {
+     "mot": "Polyurie",
+     "def": "Urines en quantité excessive"
     }
    ],
    "syn": "plusieurs"
@@ -901,7 +937,11 @@
    "exemples": [
     {
      "mot": "Fibromyalgie",
-     "def": "Affection chronique douleurs musculaire"
+     "def": "Maladie chronique qui provoque des douleurs musculaires diffuses"
+    },
+    {
+     "mot": "Névralgie",
+     "def": "Douleur sur le trajet d'un nerf"
     }
    ]
   },
@@ -952,7 +992,7 @@
    "exemples": [
     {
      "mot": "Hématémèse",
-     "def": "Rejet du sang par la bouche lors d'un effort de vomissement"
+     "def": "Vomissement de sang"
     }
    ]
   },
@@ -964,7 +1004,11 @@
    "exemples": [
     {
      "mot": "Glycémie",
-     "def": "Taux de glucose présent dans le sang"
+     "def": "Taux de sucre (glucose) dans le sang"
+    },
+    {
+     "mot": "Urémie",
+     "def": "Taux d'urée dans le sang"
     }
    ]
   },
@@ -976,7 +1020,7 @@
    "exemples": [
     {
      "mot": "Anesthésie",
-     "def": "Technique médicale qui supprime ou atténue la douleur pendant une intervention"
+     "def": "Suppression de la sensibilité, notamment à la douleur, pendant une intervention"
     }
    ]
   },
@@ -988,7 +1032,11 @@
    "exemples": [
     {
      "mot": "Pathogène",
-     "def": "Organisme vivant ou entité biologique capable de provoquer une maladie chez un hôte"
+     "def": "Qui engendre une maladie"
+    },
+    {
+     "mot": "Cancérigène",
+     "def": "Qui peut engendrer un cancer"
     }
    ],
    "syn": "engendrer"
@@ -1001,7 +1049,7 @@
    "exemples": [
     {
      "mot": "Ostéogenèse",
-     "def": "Processus de formation et de développement du tissu osseux"
+     "def": "Formation du tissu osseux"
     }
    ],
    "syn": "engendrer"
@@ -1014,7 +1062,7 @@
    "exemples": [
     {
      "mot": "Primigeste",
-     "def": "Femme qui est enceinte pour la première fois"
+     "def": "Femme qui porte un enfant pour la première fois"
     }
    ]
   },
@@ -1026,7 +1074,11 @@
    "exemples": [
     {
      "mot": "Électrocardiogramme",
-     "def": "Examen qui montre et enregistre l'activité électrique du cœur pendant un certain temps"
+     "def": "Tracé écrit de l'activité électrique du cœur"
+    },
+    {
+     "mot": "Mammographie / mammogramme",
+     "def": "La mammographie est l'examen, le mammogramme est le cliché obtenu"
     }
    ]
   },
@@ -1038,7 +1090,11 @@
    "exemples": [
     {
      "mot": "Radiographie",
-     "def": "Examen d'imagerie médicale rapide et indolore qui utilise des rayons X"
+     "def": "Enregistrement d'une image du corps par rayons X"
+    },
+    {
+     "mot": "Échographie",
+     "def": "Enregistrement d'une image du corps par ultrasons"
     }
    ]
   },
@@ -1061,8 +1117,12 @@
    "sens": "Science, étude de",
    "exemples": [
     {
-     "mot": "Pathologie",
-     "def": "Science qui étudie les maladies"
+     "mot": "Cardiologie",
+     "def": "Étude du cœur et de ses maladies"
+    },
+    {
+     "mot": "Cardiologue",
+     "def": "Médecin spécialiste qui étudie et soigne le cœur"
     }
    ]
   },
@@ -1087,7 +1147,11 @@
    "exemples": [
     {
      "mot": "Splénomégalie",
-     "def": "Augmentation anormale du volume de la rate"
+     "def": "Augmentation du volume de la rate"
+    },
+    {
+     "mot": "Hépatomégalie",
+     "def": "Augmentation du volume du foie"
     }
    ],
    "syn": "grand"
@@ -1113,7 +1177,7 @@
    "exemples": [
     {
      "mot": "Arthrose",
-     "def": "Maladie des articulations qui provoque la destruction du cartilage, la douleur et la raideur"
+     "def": "Usure de l'articulation, sans inflammation (à ne pas confondre avec l'arthrite)"
     }
    ],
    "syn": "maladie"
@@ -1126,7 +1190,11 @@
    "exemples": [
     {
      "mot": "Anoxie",
-     "def": "Manque total ou absence de dioxygène dans les tissus, un organe ou un milieu"
+     "def": "Absence d'oxygène dans les tissus"
+    },
+    {
+     "mot": "Hypoxie",
+     "def": "Manque d'oxygène dans les tissus"
     }
    ]
   },
@@ -1137,8 +1205,12 @@
    "sens": "Qui engendre, qui enfante",
    "exemples": [
     {
+     "mot": "Primipare",
+     "def": "Femme qui accouche pour la première fois"
+    },
+    {
      "mot": "Nullipare",
-     "def": "Une femme ou une femelle de mammifère qui n'a jamais accouché"
+     "def": "Femme qui n'a jamais accouché"
     }
    ],
    "syn": "engendrer"
@@ -1151,7 +1223,7 @@
    "exemples": [
     {
      "mot": "Hémiparésie",
-     "def": "Diminution de la force musculaire ou une faiblesse touchant la moitié gauche ou droite du corps"
+     "def": "Paralysie partielle d'une moitié du corps (droite ou gauche)"
     }
    ]
   },
@@ -1163,7 +1235,11 @@
    "exemples": [
     {
      "mot": "Pneumopathie",
-     "def": "Maladie, infection qui touche les poumons"
+     "def": "Maladie des poumons"
+    },
+    {
+     "mot": "Cardiopathie",
+     "def": "Maladie du cœur"
     }
    ],
    "syn": "maladie"
@@ -1176,7 +1252,11 @@
    "exemples": [
     {
      "mot": "Thrombopénie",
-     "def": "Baisse du nombre de plaquettes dans le sang (en dessous de 150 000 par microlitre)"
+     "def": "Diminution du nombre de plaquettes dans le sang (moins de 150 000 par microlitre)"
+    },
+    {
+     "mot": "Leucopénie",
+     "def": "Diminution du nombre de globules blancs"
     }
    ],
    "syn": "moins"
@@ -1189,7 +1269,7 @@
    "exemples": [
     {
      "mot": "Néphropexie",
-     "def": "Opération chirurgicale rare qui consiste à fixer un rein mobile ou descendu à sa place normale"
+     "def": "Opération qui fixe un rein descendu à sa place normale"
     }
    ]
   },
@@ -1200,8 +1280,12 @@
    "sens": "Qui mange",
    "exemples": [
     {
+     "mot": "Aérophagie",
+     "def": "Fait d'avaler de l'air"
+    },
+    {
      "mot": "Dysphagie",
-     "def": "Trouble de la déglutition qui se manifeste par une difficulté ou une douleur à faire passer les aliments, les liquides ou la salive de la bouche vers l'estomac"
+     "def": "Difficulté à avaler"
     }
    ]
   },
@@ -1213,7 +1297,7 @@
    "exemples": [
     {
      "mot": "Hydrophile",
-     "def": "Qui aime l'eau"
+     "def": "Qui aime l'eau, qui l'absorbe (ex. coton hydrophile)"
     }
    ]
   },
@@ -1225,7 +1309,11 @@
    "exemples": [
     {
      "mot": "Émétophobie",
-     "def": "Peur panique de vomir"
+     "def": "Peur de vomir"
+    },
+    {
+     "mot": "Claustrophobie",
+     "def": "Peur des espaces fermés"
     }
    ]
   },
@@ -1237,7 +1325,7 @@
    "exemples": [
     {
      "mot": "Rhinoplastie",
-     "def": "Intervention de chirurgie plastique ou réparatrice qui consiste à modifier la forme, la taille ou la structure du nez"
+     "def": "Chirurgie qui modifie ou reconstruit la forme du nez"
     }
    ]
   },
@@ -1281,7 +1369,11 @@
    "exemples": [
     {
      "mot": "Rhinorrhée",
-     "def": "Écoulement nasal abondant"
+     "def": "Écoulement par le nez"
+    },
+    {
+     "mot": "Diarrhée",
+     "def": "Écoulement de selles liquides"
     }
    ]
   },
@@ -1309,11 +1401,11 @@
    "exemples": [
     {
      "mot": "Hémostase",
-     "def": "Processus, stopper un saignement, contraction du vaisseau"
+     "def": "Arrêt d'un saignement"
     },
     {
      "mot": "Bactériostatique",
-     "def": "Bloque la croissance des bactéries"
+     "def": "Qui stoppe la multiplication des bactéries, sans les tuer"
     }
    ]
   },
@@ -1325,11 +1417,11 @@
    "exemples": [
     {
      "mot": "Asthénie",
-     "def": "Fatigue générale"
+     "def": "Manque de force : fatigue générale"
     },
     {
      "mot": "Neurasthénie",
-     "def": "Fatigue chronique associée à de l'anxiété"
+     "def": "Fatigue nerveuse chronique, souvent avec de l'anxiété"
     }
    ]
   },
@@ -1341,11 +1433,11 @@
    "exemples": [
     {
      "mot": "Colostomie",
-     "def": "Abouchement chirurgical du côlon à la peau"
+     "def": "Abouchement du côlon à la peau"
     },
     {
      "mot": "Jéjunostomie",
-     "def": "Création d'une ouverture au niveau du jéjunum (la partie du milieu de l'intestin grêle)"
+     "def": "Abouchement du jéjunum (milieu de l'intestin grêle) à la peau"
     }
    ]
   },
@@ -1357,11 +1449,11 @@
    "exemples": [
     {
      "mot": "Chimiothérapie",
-     "def": "Utilisation de substances chimiques par voie orale ou intraveineuse"
+     "def": "Traitement par des substances chimiques"
     },
     {
      "mot": "Cryothérapie",
-     "def": "Méthode de soin qui utilise le froid intense"
+     "def": "Traitement par le froid"
     }
    ]
   },
@@ -1389,11 +1481,11 @@
    "exemples": [
     {
      "mot": "Laparotomie",
-     "def": "Opération chirurgicale consistant à ouvrir le ventre avec une grande coupure"
+     "def": "Incision de l'abdomen pour l'ouvrir"
     },
     {
      "mot": "Trachéotomie",
-     "def": "Intervention chirurgicale consistant à pratiquer une ouverture dans la trachée pour y insérer un tube"
+     "def": "Incision de la trachée pour y placer une canule"
     }
    ],
    "syn": "chirurgie"
@@ -1422,11 +1514,11 @@
    "exemples": [
     {
      "mot": "Oligurie",
-     "def": "Diminution anormale du volume des urines"
+     "def": "Peu d'urine : volume anormalement faible"
     },
     {
      "mot": "Hématurie",
-     "def": "Présence anormale de globules rouges (ou hématies) dans les urines"
+     "def": "Présence de sang dans les urines"
     }
    ]
   },
